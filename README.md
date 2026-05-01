@@ -71,7 +71,7 @@ Network-Intrusion-Detection-ML/
 
 #### 1. Clone or Download the Repository
 ```bash
-git clone <repository-url>
+git clone https://github.com/QuocHuy0411/Network-Intrusion-Detection-ML.git
 cd Network-Intrusion-Detection-ML
 ```
 
@@ -259,15 +259,3 @@ The project evaluated 5 different Machine Learning algorithms on a held-out test
 **Memory Issues with Large Datasets**
 - Process data in batches (see `step2_preprocessing_eda.ipynb`)
 - Use the optimized data format from preprocessing step
-
----
-
-## 📞 Support & Contact
-
-For questions or issues, please refer to the project documentation or contact the project maintainers.
-
----
-
-**Last Updated**: May 2026  
-**Status**: Production Ready  
-**Version**: 1.0
