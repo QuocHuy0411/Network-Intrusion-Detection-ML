@@ -1,0 +1,15 @@
+# Data and Models
+data/
+models/*.pkl
+
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
