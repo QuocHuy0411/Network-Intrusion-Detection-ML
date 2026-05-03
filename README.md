@@ -1,6 +1,16 @@
 # 🛡️ Network Intrusion Detection System (NIDS)
 
-## 📖 Project Introduction
+## � Table of Contents
+- [📖 Project Introduction](#-project-introduction) - Line 4
+- [📂 Project Structure](#-project-structure) - Line 34
+- [🛠️ Installation Guide](#️-installation-guide) - Line 67
+- [🚀 Usage Instructions](#-usage-instructions) - Line 100
+- [📊 Summary of Results](#-summary-of-results) - Line 180
+- [📋 Additional Notes](#-additional-notes) - Line 240
+
+---
+
+## �📖 Project Introduction
 
 ### Overview
 This project implements a **Machine Learning-based Network Intrusion Detection System (NIDS)** designed to analyze network traffic flows and identify malicious activities in real-time. The system leverages advanced classification algorithms to detect various types of network attacks with high accuracy.
@@ -191,6 +201,9 @@ The project evaluated 5 different Machine Learning algorithms on a held-out test
 | KNN | 95.8% | 0.96 | 0.96 | 0.96 |
 | SVM (Linear) | 80.3% | 0.81 | 0.80 | 0.79 |
 
+### Graph
+Graph : step2_preprocessing_eda.ipynb
+Graph : step4_5_modeling.ipynb
 ### Key Findings
 
 ✅ **Model Selection - Random Forest**
